@@ -4,7 +4,7 @@ Semester portfolio for Modeling Multimodal AI (MAS.S60 / 6.S985), Spring 2026.
 
 ## Final Project
 
-**RepoDesign** — a multimodal system that generates software implementation plans from codebase structure + architecture diagrams. We fine-tuned Qwen3-VL-235B with GRPO and a 6-component reward function, achieving 100% format compliance and 67% F1 on created-file prediction across unseen repositories.
+**RepoDesign** — a multimodal system that generates software implementation plans from codebase structure + architecture diagrams. We fine-tuned Qwen3-VL-235B with GRPO and a 6-component reward function, reaching 100% format compliance on both held-out and unseen-repo eval splits, and 0.67 raw F1 on created-file prediction across the 13 applicable held-out examples.
 
 [Final project writeup and code](./final-project/)
 
